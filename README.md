@@ -1,19 +1,10 @@
 ## Hi there 👋
 
-| [![kymahns's GitHub stats](https://github-readme-stats.vercel.app/api?username=kymahns&show_icons=true&rank_icon=github&count_private=true&theme=dark&hide_border=true)](https://github.com/anuraghazra/github-readme-stats) | [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=kymahns&layout=compact&theme=dark&hide_border=true)](https://github.com/anuraghazra/github-readme-stats) |
+Systems software engineer focused on low-level performance, distributed systems, and self-hosted infrastructure — **[namxs.com](https://namxs.com)**
+
+- 🔭 **Currently building:** A C++ chess engine (alpha-beta pruning, Zobrist hashing, transposition tables, WebAssembly browser runtime), a distributed key-value store with leader election and fault-injection testing, and a custom B+ tree / LRU buffer-pool database engine
+- ⚙️ **Core stack:** C++, Rust, Python, WebAssembly, Docker, Linux
+- 🌐 **Portfolio & live demos:** [namxs.com](https://namxs.com)
+
+| [![namxs-dev's GitHub stats](https://github-readme-stats.vercel.app/api?username=namxs-dev&show_icons=true&rank_icon=github&count_private=true&theme=dark&hide_border=true)](https://github.com/namxs-dev) | [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=namxs-dev&layout=compact&theme=dark&hide_border=true)](https://github.com/namxs-dev) |
 | :---: | :---: |
-
-<!--
-**kymahns/kymahns** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 2👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
